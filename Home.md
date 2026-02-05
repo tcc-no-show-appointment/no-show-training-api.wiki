@@ -23,4 +23,4 @@
 * Retorna o status do sistema atualmente
 
 ## 🗄️ Model Management ✅
-### GET /models (Lista todas as versões treinadas e suas métricas)
+### GET /model-history (Lista todas as versões treinadas e suas métricas)
