@@ -14,9 +14,8 @@
 5. Pré-processamento e Engenharia de Features ✅ (ajustar no no-show-lib)
 6. Salvamento pós engenharia de features ✅
 7. Treinamento do Modelo ✅ (ajustar no no-show-lib)
-8. Avaliação (Se acurácia < X%, aborta) ⏳
-9. Upload para Azure Blob Storage (v1, v2...) ✅
-10. Registrar o novo modelo na tabela de modelos ✅
+8. Upload para Azure Blob Storage (v1, v2...) ✅
+9. Registrar o novo modelo na tabela de modelos ✅
 
 ## ⚙️ System ✅
 ### GET /health   
